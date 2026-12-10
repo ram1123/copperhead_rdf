@@ -1,0 +1,7 @@
+module "copperhead_rdf" {
+  requires cplusplus
+  module "/Users/ramkrishnasharma/Documents/copperhead/copperheadV2/copperhead_rdf/cpp/include/copperhead_rdf/graph.hpp" { header "/Users/ramkrishnasharma/Documents/copperhead/copperheadV2/copperhead_rdf/cpp/include/copperhead_rdf/graph.hpp" export * }
+  link "libcopperhead_rdf.dylib"
+  export *
+}
+
